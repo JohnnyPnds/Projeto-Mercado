@@ -1,6 +1,6 @@
 # 🛒 Projeto Mercado
 
-Site fictício de supermercado desenvolvido como trabalho acadêmico, usando apenas front-end.
+Site fictício de supermercado desenvolvido apenas com front-end.
 
 🔗 **Veja o site funcionando:** https://johnnypnds.github.io/Projeto-Mercado/
 
